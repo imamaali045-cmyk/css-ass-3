@@ -1,0 +1,26 @@
+@media (max-width: 576px) {
+
+  /* FIX ALL FIXED WIDTHS */
+  .w-25,
+  .w-50,
+  .w-75 {
+    width: 100% !important;
+  }
+
+  /* IMAGES */
+  img {
+    max-width: 50%;
+    height: auto;
+  }
+
+  /* CTA CENTER */
+  .cta .input-group {
+    width: 50% !important;
+  }
+
+  /* FOOTER */
+  footer .content {
+    width: 50% !important;
+  }
+
+}
